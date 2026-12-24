@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:6a1b9a,100:fe428e&height=200&section=header&text=Rajat%20Gupta&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer&descAlignY=58&animation=fadeIn" alt="Rajat Gupta, Software Developer" />
 
 <a href="https://github.com/myCode2206">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=FE428E&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile!;Building+with+TypeScript+and+Node.js;Solving+DSA+in+C%2B%2B+and+Java;Currently+learning+Machine+Learning;Open+to+open-source+collaboration" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=FE428E&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile!;Solving+DSA+in+C%2B%2B+and+Java;Currently+learning+Machine+Learning;Open+to+open-source+collaboration" alt="Typing introduction" />
 </a>
 
 <p>
@@ -81,10 +81,13 @@ flowchart LR
 
 </div>
 
-## 🌌 3D Contribution Graph
+## 👾 Pac-Man Eats My Contributions
 
 <div align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D view of my contributions" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myCode2206/myCode2206/output/pacman-contribution-graph-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/myCode2206/myCode2206/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" />
+  </picture>
 </div>
 
 ## ⚡ Recent Activity
