@@ -101,7 +101,7 @@ flowchart LR
   <img src="https://raw.githubusercontent.com/myCode2206/myCode2206/output/github-snake-dark.svg" alt="Snake eating my contribution graph" />
 </div>
 
-<details>
+<details open>
 <summary><b>🏆 Hacktoberfest 2023 Badges</b></summary>
 <br/>
 
@@ -109,7 +109,7 @@ flowchart LR
 
 </details>
 
-<details>
+<details open>
 <summary><b>✍️ Random Dev Quote</b></summary>
 <br/>
 
