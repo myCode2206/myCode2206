@@ -86,9 +86,7 @@ flowchart LR
 ## 🧠 LeetCode
 
 <div align="center">
-  <a href="https://leetcode.com/u/_itzRajat2206/">
-    <img width="520" src="https://leetcard.jacoblin.cool/_itzRajat2206?theme=radical&font=Fira%20Code&ext=heatmap" alt="LeetCode stats for _itzRajat2206" />
-  </a>
+  <img width="520" src="https://leetcard.jacoblin.cool/_itzRajat2206?theme=radical&font=Fira%20Code&hide=username" alt="LeetCode stats" />
 </div>
 
 ## ⚡ Recent Activity
