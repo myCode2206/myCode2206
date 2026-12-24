@@ -1,40 +1,117 @@
-![MasterHead](https://user-images.githubusercontent.com/61057666/169029838-74df663d-2e62-4d77-bdff-b43f7d63f00f.png)
-<h1 align="center">Hi 👋, I'm Rajat Gupta</h1>
-<h3 align="center">Software Developer</h3>
-<img align="right" alt="Coding" width="400"
-    src="https://camo.githubusercontent.com/d972b3fdd96f5bcda3cb22db4be78c78db577b6a4aa58d779523cc1f598f1e8d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966">
+<div align="center">
 
-<br><br>
-🌱 I’m currently learning ML<br><br>👯 I’m looking to collaborate on OpenSource Projects.<br><br>💬 Ask me about WebD,Cpp,Java,DSA<br><br>📫 How to reach me guptarajat2206@gmail.com<br><br>⚡ Fun fact: While There's CODE There's A BUG.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:6a1b9a,100:fe428e&height=200&section=header&text=Rajat%20Gupta&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Software%20Developer&descAlignY=58&animation=fadeIn" alt="Rajat Gupta, Software Developer" />
 
+<a href="https://github.com/myCode2206">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=FE428E&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+welcome+to+my+profile!;Building+with+TypeScript+and+Node.js;Solving+DSA+in+C%2B%2B+and+Java;Currently+learning+Machine+Learning;Open+to+open-source+collaboration" alt="Typing introduction" />
+</a>
 
+<p>
+  <a href="https://www.linkedin.com/in/rajat-gupta-5a3b00234/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:guptarajat2206@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></p>
 
-
-<br><br><br>
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajat-gupta-5a3b00234/) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=myCode2206&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=myCode2206&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=myCode2206&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=myCode2206&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-<!--### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=myCode2206&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=myCode2206&icon=0&color=0)](https://visitcount.itsvg.in)
--->
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧑‍💻 About Me
 
-### 🏆 HacktoberFest 2023
-[![An image of @mycode2206's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/mycode2206)](https://holopin.io/@mycode2206)
+<img align="right" alt="Coding animation" width="360" src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif" />
+
+```ts
+const rajat = {
+  role: "Software Developer",
+  learning: ["Machine Learning"],
+  askMeAbout: ["Web Dev", "C++", "Java", "DSA"],
+  collaborateOn: "Open Source Projects",
+  reachMe: "guptarajat2206@gmail.com",
+  funFact: "While there's CODE, there's a BUG 🐛",
+};
+```
+
+<br clear="right" />
+
+## 🚀 Featured Projects
+
+| Project | About | Stack |
+| :-- | :-- | :-- |
+| [**LeetCode → GitHub Sync**](https://github.com/myCode2206/LEETCODE_SYNC) | Chrome extension that commits accepted LeetCode solutions to GitHub and tracks DSA revision | TypeScript · React · PostgreSQL |
+| [**URL Shortener**](https://github.com/myCode2206/URL-SHORTENER) | Production-style shortener with caching, auth and custom aliases, built in tested phases | Node.js · Express · PostgreSQL · Redis |
+| [**YOUR_STATUS**](https://github.com/myCode2206/YOUR_STATUS) | ![Stars](https://img.shields.io/github/stars/myCode2206/YOUR_STATUS?style=social) | JavaScript |
+
+<details>
+<summary><b>🔍 Inside the URL Shortener: request flow</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    C([Client]) -->|short link| A[Express API]
+    A --> R{In Redis cache?}
+    R -->|hit| D([Redirect])
+    R -->|miss| P[(PostgreSQL)]
+    P -->|fill cache| D
+```
+
+</details>
+
+## 💻 Tech Stack
+
+<div align="center">
+
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="C, C++, Java, Python, JavaScript, TypeScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,jquery" alt="HTML, CSS, React, Next.js, Tailwind, Bootstrap, jQuery" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" alt="MongoDB, MySQL, PostgreSQL, Redis" /> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=gcp,firebase,netlify,heroku,docker" alt="Google Cloud, Firebase, Netlify, Heroku, Docker" /> <br/> ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=myCode2206&theme=radical&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myCode2206&theme=radical&layout=compact&langs_count=8" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=myCode2206&theme=radical" alt="Contribution streak" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=myCode2206&theme=radical" alt="Contribution history" />
+
+</div>
+
+## 🌌 3D Contribution Graph
+
+<div align="center">
+  <img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D view of my contributions" />
+</div>
+
+## ⚡ Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/myCode2206/myCode2206/output/github-snake-dark.svg" alt="Snake eating my contribution graph" />
+</div>
+
+<details>
+<summary><b>🏆 Hacktoberfest 2023 Badges</b></summary>
+<br/>
+
+[![Holopin badges of @mycode2206](https://holopin.me/mycode2206)](https://holopin.io/@mycode2206)
+
+</details>
+
+<details>
+<summary><b>✍️ Random Dev Quote</b></summary>
+<br/>
+
+![Random dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+</details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:fe428e,50:6a1b9a,100:141321&height=110&section=footer" alt="" />
