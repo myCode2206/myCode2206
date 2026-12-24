@@ -15,15 +15,10 @@ concurrency:
   group: update-profile
 
 jobs:
-  contribution-games:
+  snake:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
-      # Pac-Man and the snake share one publish step, because each publish replaces the output branch.
-      - uses: abozanona/pacman-contribution-graph@v5.3.2
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          games: pacman
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}

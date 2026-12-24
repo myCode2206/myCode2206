@@ -62,7 +62,7 @@ flowchart LR
 | :-- | :-- |
 | **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" alt="C, C++, Java, Python, JavaScript, TypeScript" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,jquery" alt="HTML, CSS, React, Next.js, Tailwind, Bootstrap, jQuery" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,spring" alt="Node.js, Express, Django, Spring" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis" alt="MongoDB, MySQL, PostgreSQL, Redis" /> |
 | **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=gcp,firebase,netlify,heroku,docker" alt="Google Cloud, Firebase, Netlify, Heroku, Docker" /> <br/> ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
 
@@ -72,8 +72,10 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=myCode2206&theme=radical&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=myCode2206&theme=radical&show_icons=true" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myCode2206&theme=radical&layout=compact&langs_count=8" alt="Top languages" />
+
+<br/>
 
 <img src="https://streak-stats.demolab.com/?user=myCode2206&theme=radical" alt="Contribution streak" />
 
@@ -81,13 +83,12 @@ flowchart LR
 
 </div>
 
-## 👾 Pac-Man Eats My Contributions
+## 🧠 LeetCode
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myCode2206/myCode2206/output/pacman-contribution-graph-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/myCode2206/myCode2206/output/pacman-contribution-graph.svg" alt="Pac-Man eating my contribution graph" />
-  </picture>
+  <a href="https://leetcode.com/u/_itzRajat2206/">
+    <img width="520" src="https://leetcard.jacoblin.cool/_itzRajat2206?theme=radical&font=Fira%20Code&ext=heatmap" alt="LeetCode stats for _itzRajat2206" />
+  </a>
 </div>
 
 ## ⚡ Recent Activity
